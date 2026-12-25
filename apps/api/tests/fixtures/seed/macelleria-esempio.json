@@ -1,0 +1,154 @@
+{
+  "_readme": "Dati del seed. Prezzi in euro (es. 24.9) o null = 'Prezzo in negozio'. Orari: lista di fasce 'HH:MM-HH:MM' per giorno, lista vuota = chiuso. Immagini: solo URL https://res.cloudinary.com/..., altrimenti null (si caricano dal pannello). Allergeni ammessi: glutine, crostacei, uova, pesce, arachidi, soia, latte, frutta-a-guscio, sedano, senape, sesamo, solfiti, lupini, molluschi.",
+  "store": {
+    "slug": "macelleria-esempio",
+    "name": "Macelleria Esempio",
+    "description": "Macelleria di quartiere a Torino: carni selezionate, preparazioni pronte da cuocere, salumi e formaggi.",
+    "address": "Via Esempio 1, 10100 Torino (TO)",
+    "phone": "+39 011 000 0000",
+    "latitude": 45.07,
+    "longitude": 7.68,
+    "openingHours": {
+      "monday": [],
+      "tuesday": [
+        "08:00-13:00",
+        "16:00-19:30"
+      ],
+      "wednesday": [
+        "08:00-13:00",
+        "16:00-19:30"
+      ],
+      "thursday": [
+        "08:00-13:00",
+        "16:00-19:30"
+      ],
+      "friday": [
+        "08:00-13:00",
+        "16:00-19:30"
+      ],
+      "saturday": [
+        "08:00-13:00",
+        "15:30-19:00"
+      ],
+      "sunday": []
+    },
+    "heroImageUrl": null,
+    "theme": {
+      "fontPair": "classico",
+      "accentColor": "#7a1f1f",
+      "tagline": "Carni selezionate e preparazioni pronte, nel cuore di Torino.",
+      "about": "Testo di esempio da confermare con il proprietario: una macelleria di quartiere dove scegliere i tagli insieme a chi li prepara.",
+      "sections": {
+        "products": true,
+        "hours": true,
+        "map": true,
+        "contacts": true
+      }
+    },
+    "isActive": true
+  },
+  "categories": [
+    {
+      "slug": "bovino",
+      "name": "Bovino",
+      "sortOrder": 1
+    },
+    {
+      "slug": "pollame",
+      "name": "Pollame",
+      "sortOrder": 2
+    },
+    {
+      "slug": "preparati",
+      "name": "Preparati",
+      "sortOrder": 3
+    },
+    {
+      "slug": "salumi-e-formaggi",
+      "name": "Salumi e formaggi",
+      "sortOrder": 4
+    }
+  ],
+  "products": [
+    {
+      "slug": "fiorentina-di-bovino",
+      "name": "Fiorentina di bovino",
+      "category": "bovino",
+      "description": "Taglio con osso, ideale alla griglia.",
+      "ingredients": "Carne di bovino.",
+      "cookingTips": "Togli la carne dal frigo 30 minuti prima. Griglia o piastra ben calda, 4-5 minuti per lato, poi lascia riposare 5 minuti prima di tagliare. Sala alla fine.",
+      "allergens": [],
+      "priceEuro": null,
+      "unit": "kg",
+      "pagePublished": true,
+      "isAvailable": true,
+      "sortOrder": 1,
+      "imageUrl": null,
+      "imageAlt": null
+    },
+    {
+      "slug": "hamburger-di-bovino",
+      "name": "Hamburger di bovino",
+      "category": "bovino",
+      "description": "Preparato con carne macinata di bovino.",
+      "ingredients": null,
+      "cookingTips": null,
+      "allergens": [],
+      "priceEuro": null,
+      "unit": "pz",
+      "pagePublished": false,
+      "isAvailable": true,
+      "sortOrder": 2,
+      "imageUrl": null,
+      "imageAlt": null
+    },
+    {
+      "slug": "petto-di-pollo",
+      "name": "Petto di pollo",
+      "category": "pollame",
+      "description": "Intero o a fette, come preferisci.",
+      "ingredients": null,
+      "cookingTips": null,
+      "allergens": [],
+      "priceEuro": null,
+      "unit": "kg",
+      "pagePublished": false,
+      "isAvailable": true,
+      "sortOrder": 3,
+      "imageUrl": null,
+      "imageAlt": null
+    },
+    {
+      "slug": "spiedini-misti",
+      "name": "Spiedini misti",
+      "category": "preparati",
+      "description": "Pronti da cuocere in padella o alla griglia.",
+      "ingredients": null,
+      "cookingTips": null,
+      "allergens": [],
+      "priceEuro": null,
+      "unit": "pz",
+      "pagePublished": false,
+      "isAvailable": true,
+      "sortOrder": 4,
+      "imageUrl": null,
+      "imageAlt": null
+    },
+    {
+      "slug": "salsiccia",
+      "name": "Salsiccia",
+      "category": "preparati",
+      "description": "Da cuocere alla griglia, in padella o nel sugo.",
+      "ingredients": null,
+      "cookingTips": null,
+      "allergens": [],
+      "priceEuro": null,
+      "unit": "kg",
+      "pagePublished": false,
+      "isAvailable": true,
+      "sortOrder": 5,
+      "imageUrl": null,
+      "imageAlt": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Vetrine di quartiere",
+  "short_name": "Vetrine",
+  "description": "Le vetrine online delle botteghe di quartiere.",
+  "lang": "it",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#faf6ee",
+  "theme_color": "#faf6ee",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

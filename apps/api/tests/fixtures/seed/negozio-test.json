@@ -1,0 +1,30 @@
+{
+  "_readme": "Negozio fittizio usato dai test di isolamento tra negozi e dallo script di verifica in produzione. Non è una vetrina reale.",
+  "store": {
+    "slug": "negozio-test",
+    "name": "Negozio Test",
+    "description": "Negozio di prova per i test di isolamento.",
+    "address": null,
+    "phone": null,
+    "latitude": null,
+    "longitude": null,
+    "openingHours": {},
+    "heroImageUrl": null,
+    "isActive": true
+  },
+  "categories": [
+    { "slug": "test", "name": "Test", "sortOrder": 1 }
+  ],
+  "products": [
+    {
+      "slug": "prodotto-test",
+      "name": "Prodotto Test",
+      "category": "test",
+      "description": "Prodotto di prova.",
+      "priceEuro": 1,
+      "unit": "pz",
+      "pagePublished": true,
+      "sortOrder": 1
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+# Blueprint Render: Dashboard > New > Blueprint > collega il repo. Le variabili con sync:false
+# (segreti) vengono chieste al momento della creazione e non stanno mai nel repository.
+services:
+  - type: web
+    name: macelleria-vetrine-api
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: main
+    # Build + seed a ogni deploy (solo negozi, categorie e prodotti: nessun utente, nessuna variabile di
+    # credenziali). seed:dist usa sempre --only-missing: crea solo i dati mancanti e non
+    # sovrascrive mai le modifiche fatte dal pannello; non usa mai --reset. Se il seed fallisce, il
+    # deploy si ferma e resta online la versione precedente.
+    buildCommand: npm install && npm run build && npm run seed:dist -w apps/api -- --force
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "24"
+      # Con NODE_ENV=production npm install salterebbe le devDependencies (TypeScript, Vite) necessarie alla build.
+      - key: NPM_CONFIG_INCLUDE
+        value: dev
+      - key: MONGODB_DB_NAME
+        value: vetrine
+      - key: ALLOWED_ORIGINS
+        value: https://macelleria-vetrine-web.vercel.app
+      # Proxy Vercel + bilanciatore Render: req.ip = IP reale del visitatore (rate limit per IP).
+      - key: TRUST_PROXY
+        value: "2"
+      - key: LOGIN_RATE_LIMIT_MAX
+        value: "10"
+      - key: PUBLIC_RATE_LIMIT_MAX
+        value: "120"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      # Cloudinary: le tre variabili separate oppure, in alternativa, la sola CLOUDINARY_URL
+      # (cloudinary://API_KEY:API_SECRET@CLOUD_NAME) aggiunta a mano nel pannello.
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
